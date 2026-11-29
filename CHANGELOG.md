@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.7.1 (2026-11-29)
+
+- VS Code: GitHub Copilot now loads the GitRanks server from the plugin. `mcp.json` holds only the server's type and URL,
+  as the Agent Plugins format asks: Copilot skipped a server with any other field. Clients still learn how to sign in
+  from the server itself.
+- README: VS Code's setup by hand goes in GitHub Copilot's MCP file, `~/.copilot/mcp-config.json`.
+
 ## 0.7.0 (2026-11-28)
 
 - GitRanks Build is open to every signed-in person. When your agent sees none of Build's tools, the `build` skill and
