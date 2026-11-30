@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- README: Codex signs in as `codex mcp add` adds GitRanks, so its setup is one step. `codex mcp login gitranks` stays
+  for when no browser opens.
+
 ## 0.7.1 (2026-11-29)
 
 - VS Code: GitHub Copilot now loads the GitRanks server from the plugin. `mcp.json` holds only the server's type and URL,
