@@ -8,7 +8,7 @@ in your name. Free.
 [![Add gitranks MCP server to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=gitranks&config=eyJ1cmwiOiJodHRwczovL21jcC5naXRyYW5rcy5jb20vbWNwIn0%3D)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_GitRanks_Contribute-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=gitranks&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.gitranks.com%2Fmcp%22%7D)
 [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=gitranks&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.gitranks.com%2Fmcp%22%7D)
-[![Install in ChatGPT and Codex](https://img.shields.io/badge/ChatGPT_and_Codex-Install_GitRanks_Contribute-000000?style=flat-square&logo=openai&logoColor=white)](https://chatgpt.com/plugins/plugin_asdk_app_6afdb40f4a68819197f8b138e9a15210)
+[![Install in ChatGPT](https://img.shields.io/badge/ChatGPT-Install_GitRanks_Contribute-000000?style=flat-square&logo=openai&logoColor=white)](https://chatgpt.com/plugins/plugin_asdk_app_6afdb40f4a68819197f8b138e9a15210)
 
 [![In Claude Code: install the plugin with one command, sign in once on gitranks.com, then ask for an open-source issue and get your picks](assets/one-command.gif)](#claude-code)
 
@@ -51,7 +51,7 @@ This repository connects your own agent (Claude Code, Codex, Cursor, Gemini CLI 
 MCP server at `https://mcp.gitranks.com/mcp`, and adds a `contribute` skill that walks it through one issue (and a
 `build` skill for GitRanks Build). It holds only configuration and instructions: the server runs on GitRanks.
 
-Add the server's URL to your agent, then sign in from it. Your agent opens gitranks.com in your browser: sign in with
+Add the server's URL to your agent, or install the plugin, then sign in from it. Your agent opens gitranks.com in your browser: sign in with
 GitHub, check what the agent will be able to do, and press **Allow**. Your agent keeps the access it gets and renews it
 by itself while you use it. Nobody copies a token.
 
@@ -77,8 +77,10 @@ One click, then confirm in your client and sign in on gitranks.com when it asks:
 - **Cursor:** [![Add gitranks MCP server to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=gitranks&config=eyJ1cmwiOiJodHRwczovL21jcC5naXRyYW5rcy5jb20vbWNwIn0%3D)
 - **VS Code:** [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_GitRanks_Contribute-0098FF?style=flat-square&logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=gitranks&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.gitranks.com%2Fmcp%22%7D)
 - **Kiro:** [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=gitranks&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.gitranks.com%2Fmcp%22%7D)
+- **ChatGPT:** [GitRanks Contribute in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6afdb40f4a68819197f8b138e9a15210): press **Install plugin**.
 
-Each link opens the client's own add-server dialog with the URL filled in; nothing is added until you confirm it there.
+The Claude, Cursor, VS Code and Kiro links open the client's own add-server dialog with the URL filled in; nothing is
+added until you confirm it there. The ChatGPT link opens the plugin's page in the directory.
 The setup line for every other client is below. Whichever client you use, the same limits keep it
 [fair to maintainers](#fair-to-maintainers).
 
@@ -144,8 +146,9 @@ opens the pull request you approve; it runs no model for you.
    time, gitranks.com asks for GitHub access to fork the repository and open the pull request.
 
 Without the plugin, run `codex mcp add gitranks --url https://mcp.gitranks.com/mcp` in a terminal. It signs in right
-away; if no browser opens, run `codex mcp login gitranks`. The IDE extension has no plugins: **Settings → MCP servers
-→ Add server → Streamable HTTP**, enter `https://mcp.gitranks.com/mcp`, then restart Codex.
+away; if no browser opens, run `codex mcp login gitranks`. The IDE extension has no plugins: in its settings, open **MCP servers
+→ Add server**, name it `gitranks`, choose **Streamable HTTP**, enter `https://mcp.gitranks.com/mcp` and restart the
+extension. The first time it uses GitRanks, gitranks.com opens, where you press **Allow**.
 
 ### Cursor
 
