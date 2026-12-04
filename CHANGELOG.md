@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- README: ChatGPT and Codex install GitRanks Contribute from the OpenAI plugin directory, where it is listed
+  since 2026-12-04. `codex mcp add` stays for Codex without the plugin.
+
 ## 0.7.2 (2026-12-04)
 
 - The `build` skill's description says "teach me how to build something with GitRanks" and "build something with
