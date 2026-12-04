@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.7.2 (2026-12-04)
+
+- The `build` skill's description says "teach me how to build something with GitRanks" and "build something with
+  GitRanks" where it said `<X>`: the ChatGPT plugin directory's skill check failed on the angle brackets.
 - README: Codex signs in as `codex mcp add` adds GitRanks, so its setup is one step. `codex mcp login gitranks` stays
   for when no browser opens.
 
