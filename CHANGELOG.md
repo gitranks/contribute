@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.8.1 (2026-12-17)
+
+- The ChatGPT directory listing names Codex alone as the agent to fix an issue in, as the directory asks of a
+  plugin's description. The README and the skill still name Claude Code and Codex.
+
 ## 0.8.0 (2026-12-17)
 
 - Signing in sets you up: the GitRanks page where you press Allow shows how you approve each pull request and the daily
