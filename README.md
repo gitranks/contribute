@@ -38,7 +38,7 @@ Add the server's URL to your agent, or install the plugin, then sign in from it.
 
 Each agent you connect is listed on gitranks.com on [Your agent](https://gitranks.com/my/agent?utm_source=github&utm_campaign=plugin-readme), where you can disconnect it at any time.
 
-A client that can't sign in can still use a personal token: see [Use a token instead](docs/install.md#use-a-token-instead). With a token, finish the setup once on gitranks.com, about 2 minutes, at [gitranks.com/contribute/start](https://gitranks.com/contribute/start?utm_source=github&utm_campaign=plugin-readme): your agent gives you the link the first time.
+A client that can't sign in can still use a personal token: see [Use a token instead](docs/install.md#use-a-token-instead). With a token, or if you already use GitRanks Learn, finish Contribute's setup once on gitranks.com, about 2 minutes, at [gitranks.com/contribute/start](https://gitranks.com/contribute/start?utm_source=github&utm_campaign=plugin-readme): your agent gives you the link the first time.
 
 **Then ask your agent:** "Find me an open-source issue to work on with GitRanks." It shows you a few issues and you choose one. When it hands the change back, it gives you a link: review the change there and approve the pull request. Nothing reaches GitHub before you approve it; the first time, gitranks.com asks for GitHub access to fork the repository and open the pull request in your name. Setup for every client, troubleshooting and help: [the MCP docs](https://gitranks.com/contribute/mcp?utm_source=github&utm_campaign=plugin-readme).
 
@@ -59,11 +59,11 @@ Without the plugin: `claude mcp add --scope user --transport http gitranks https
 
 In the Codex app, open **Plugins**, search for `GitRanks Contribute` and press **+** (in the Codex CLI: `/plugins`). Without the plugin: `codex mcp add gitranks --url https://mcp.gitranks.com/mcp`.
 
-### Cursor, VS Code, Kiro and Claude
+### Cursor, VS Code and Kiro
 
 Use the buttons at the top: each opens the client's own add-server dialog with the URL filled in.
 
-### ChatGPT and claude.ai
+### ChatGPT, claude.ai and Claude Desktop
 
 Install it from the [ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6afdb40f4a68819197f8b138e9a15210) or the Add to Claude button, then find issues and choose one. They can't run a shell, so the fix continues in Codex or Claude Code: the answer gives you a link to [gitranks.com/contribute/continue](https://gitranks.com/contribute/continue?utm_source=github&utm_campaign=plugin-readme).
 

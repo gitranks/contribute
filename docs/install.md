@@ -1,8 +1,6 @@
 # Installing GitRanks Contribute
 
-## Install
-
-### How you connect
+## How you connect
 
 This repository connects your own agent (Claude Code, Codex, Cursor, Gemini CLI and others) to the GitRanks Contribute MCP server at `https://mcp.gitranks.com/mcp`, and adds a `contribute` skill that walks it through one issue (and a `build` skill for GitRanks Build). It holds only configuration and instructions: the server runs on GitRanks.
 
@@ -10,11 +8,11 @@ Add the server's URL to your agent, or install the plugin, then sign in from it.
 
 Each agent you connect is listed on gitranks.com on [Your agent](https://gitranks.com/my/agent?utm_source=github&utm_campaign=plugin-readme), where you can disconnect it at any time.
 
-A client that can't sign in can still use a personal token: see [Use a token instead](#use-a-token-instead). With a token, finish the setup once on gitranks.com, about 2 minutes, at [gitranks.com/contribute/start](https://gitranks.com/contribute/start?utm_source=github&utm_campaign=plugin-readme): your agent gives you the link the first time.
+A client that can't sign in can still use a personal token: see [Use a token instead](#use-a-token-instead). With a token, or if you already use GitRanks Learn, finish Contribute's setup once on gitranks.com, about 2 minutes, at [gitranks.com/contribute/start](https://gitranks.com/contribute/start?utm_source=github&utm_campaign=plugin-readme): your agent gives you the link the first time.
 
 **Then ask your agent:** "Find me an open-source issue to work on with GitRanks." It shows you a few issues and you choose one. When it hands the change back, it gives you a link: review the change there and approve the pull request. Nothing reaches GitHub before you approve it; the first time, gitranks.com asks for GitHub access to fork the repository and open the pull request in your name. Setup for every client, troubleshooting and help: [the MCP docs](https://gitranks.com/contribute/mcp?utm_source=github&utm_campaign=plugin-readme).
 
-### One-click install
+## One-click install
 
 One click, then confirm in your client and sign in on gitranks.com when it asks:
 
@@ -26,7 +24,7 @@ One click, then confirm in your client and sign in on gitranks.com when it asks:
 
 The Claude, Cursor, VS Code and Kiro links open the client's own add-server dialog with the URL filled in; nothing is added until you confirm it there. The ChatGPT link opens the plugin's page in the directory. The setup line for every other client is below. Whichever client you use, the same limits keep it [fair to maintainers](../README.md#fair-to-maintainers).
 
-### Claude Code
+## Claude Code
 
 ```bash
 claude plugin marketplace add gitranks/contribute
@@ -39,19 +37,19 @@ Then run `/mcp`, pick `plugin:gitranks-contribute:gitranks`, choose **Authentica
 
 Without the plugin: `claude mcp add --scope user --transport http gitranks https://mcp.gitranks.com/mcp`, then `/mcp` → `gitranks` → **Authenticate**.
 
-### Claude Desktop and claude.ai
+## Claude Desktop and claude.ai
 
 Use the [Add to Claude link](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GitRanks%20Contribute&connectorUrl=https%3A%2F%2Fmcp.gitranks.com%2Fmcp) above, or by hand: **Customize → Connectors → Add → Add custom connector**, name `GitRanks Contribute`, URL `https://mcp.gitranks.com/mcp`. Then **Connect** it and sign in on gitranks.com.
 
 In Claude Desktop and claude.ai you can find, take and track issues. The fix needs Claude Code or another agent that can run a shell, signed in to the same account: it picks up the issue you took. When Claude can't run a shell, it gives you the link to [gitranks.com/contribute/continue](https://gitranks.com/contribute/continue?utm_source=github&utm_campaign=plugin-readme), which sets up Claude Code or Codex.
 
-### ChatGPT
+## ChatGPT
 
 Open [GitRanks Contribute in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6afdb40f4a68819197f8b138e9a15210) and press **Install plugin**. ChatGPT asks you to sign in: your browser opens GitRanks, where you allow it. Then start a new chat and pick it with **@**.
 
 In ChatGPT, on the web, desktop or your phone, you can find issues, choose one and track your work. ChatGPT can't run a shell, so it takes no issue: for the one you choose it gives you a link to [gitranks.com/contribute/continue](https://gitranks.com/contribute/continue?utm_source=github&utm_campaign=plugin-readme), which sets up Codex or Claude Code, signed in to the same account, and gives you a prompt to go on with (it names the issue when ChatGPT showed it in full; for a hidden one, your agent finds it again with you).
 
-### Gemini CLI
+## Gemini CLI
 
 ```bash
 gemini extensions install https://github.com/gitranks/contribute
@@ -61,7 +59,7 @@ Then run `/mcp auth gitranks` and sign in on gitranks.com.
 
 Without the extension: `gemini mcp add --scope user --transport http gitranks https://mcp.gitranks.com/mcp`, then `/mcp auth gitranks`.
 
-### Codex
+## Codex
 
 Codex can work on open-source issues picked for your skills, and you review every change before a pull request opens in your name. The work runs on your ChatGPT plan. GitRanks picks the issue, briefs Codex on it, checks the patch and opens the pull request you approve; it runs no model for you.
 
@@ -71,7 +69,7 @@ Codex can work on open-source issues picked for your skills, and you review ever
 
 Without the plugin, run `codex mcp add gitranks --url https://mcp.gitranks.com/mcp` in a terminal. It signs in right away; if no browser opens, run `codex mcp login gitranks`. The IDE extension has no plugins: in its settings, open **MCP servers → Add server**, name it `gitranks`, choose **Streamable HTTP**, enter `https://mcp.gitranks.com/mcp` and restart the extension. The first time it uses GitRanks, gitranks.com opens, where you press **Allow**.
 
-### Cursor
+## Cursor
 
 GitRanks hands Cursor's agent an open-source issue that fits your skills, and you review the change before a pull request opens in your name. The agent runs on your Cursor plan.
 
@@ -84,7 +82,7 @@ GitRanks hands Cursor's agent an open-source issue that fits your skills, and yo
 2. Cursor offers to sign in when it connects: gitranks.com opens, you sign in with GitHub and press **Allow**. There's no token to copy.
 3. In the agent panel, ask: "Find me an open-source issue to work on with GitRanks." Pick one from the list, and Cursor's agent takes it, fixes it and hands the change back. Then review and approve on gitranks.com.
 
-### VS Code and Kiro
+## VS Code and Kiro
 
 Use the buttons above, or add the server by its URL alone; the editor offers to sign in when it first connects. The VS Code buttons above add the server alone, without the skill.
 
@@ -100,7 +98,7 @@ Use the buttons above, or add the server by its URL alone; the editor offers to 
   { "mcpServers": { "gitranks": { "url": "https://mcp.gitranks.com/mcp" } } }
   ```
 
-### Other clients
+## Other clients
 
 Each one connects by the URL alone and signs in on gitranks.com in your browser:
 
@@ -126,7 +124,7 @@ Each one connects by the URL alone and signs in on gitranks.com in your browser:
 
 - **Any MCP client** with streamable HTTP and sign-in: URL `https://mcp.gitranks.com/mcp`, nothing else.
 
-### Antigravity
+## Antigravity
 
 1. Add the server to Antigravity's MCP config, `~/.gemini/config/mcp_config.json`, with the URL alone. In the IDE, open it from the … menu at the top of the agent panel → MCP Servers → Manage MCP Servers → View raw config.
 
@@ -140,7 +138,7 @@ Don't use the **Authenticate** button on the **Manage MCP Servers** page: it onl
 
 A token works too: see [Use a token instead](#use-a-token-instead).
 
-### Plugin formats in this repository
+## Plugin formats in this repository
 
 The skills in `skills/contribute/SKILL.md` and `skills/build/SKILL.md` work in any agent that reads Agent Skills. The repository packages them with the server for each plugin format below. Each connects by signing in.
 

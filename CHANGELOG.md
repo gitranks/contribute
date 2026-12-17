@@ -4,7 +4,7 @@
 
 - README: what it is, the install buttons on one line and how it works come first, then the film; every paragraph is one
   line, so pages that keep line breaks (the GitHub MCP Registry) show whole sentences. The setup section is gone: signing
-  in sets you up, and a token user gets the setup link under "How you connect".
+  in sets you up, and a token or Learn user gets the setup link in the README's Install section and in docs/install.md.
 - The README is shorter: it keeps Claude Code, Codex, the one-click buttons and ChatGPT/claude.ai. Every other client,
   personal tokens and the plugin formats are in [docs/install.md](docs/install.md). The skill links there for tokens.
 - The Devin manifest names the server by its URL alone, which the Claude plugin directory's policy accepts.
