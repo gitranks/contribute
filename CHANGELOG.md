@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+## 0.8.0 (2026-12-17)
+
+- Signing in sets you up: the GitRanks page where you press Allow shows how you approve each pull request and the daily
+  limits, and Allow finishes the setup. A personal token, or GitRanks Learn, still needs the 2-minute setup on
+  gitranks.com. The README and the `contribute` skill say so.
+- ChatGPT takes no issue, since the fix needs a shell: it lets you choose one and gives you a link to
+  gitranks.com/contribute/continue, which sets up Codex or Claude Code with a prompt to go on with (naming the issue
+  when it was shown in full). claude.ai and Claude Desktop give the same link when they can't run a shell. The skill, `/gitranks-contribute:find`, the README and
+  the ChatGPT directory listing say so.
+- `my_contributions` lists your work in groups: when each review ends (`reviewEndsAt`), what a fix sent back to review
+  asks (`submitNote`), and the attempts that ended in the last 14 days with why. The skill and
+  `/gitranks-contribute:status` use them.
+- Every refusal from the server names a next step; the skill has your agent tell you and follow it. GitRanks may email
+  you before a claim with no fix yet runs out.
 - README: ChatGPT and Codex install GitRanks Contribute from the OpenAI plugin directory, where it is listed
   since 2026-12-04. `codex mcp add` stays for Codex without the plugin.
 

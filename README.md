@@ -21,8 +21,10 @@ in your name. Free.
 
 ## Before your agent takes its first issue
 
-Finish setting up on gitranks.com once, about 2 minutes: it shows how approval works, what your agent may do and the
-daily limits. Your agent gives you the link the first time; it is also here:
+Signing in sets up Contribute. The GitRanks page where you press **Allow** shows how approval works, that you approve
+each pull request, and the daily limits; pressing **Allow** finishes the setup. GitRanks Learn has its own short setup.
+If you connect with a [personal token](#use-a-token-instead), or already use Learn, finish Contribute's setup once on
+gitranks.com, about 2 minutes: your agent gives you the link the first time; it is also here:
 [gitranks.com/contribute/start](https://gitranks.com/contribute/start?utm_source=github&utm_campaign=plugin-readme).
 
 ## Learn while you fix
@@ -62,8 +64,7 @@ any time.
 A client that can't sign in can still use a personal token: see [Use a token instead](#use-a-token-instead).
 
 **Then ask your agent:** "Find me an open-source issue to work on with GitRanks." It shows you a few issues and you
-choose one. Before it takes the first one, it gives you the link to the
-[setup](#before-your-agent-takes-its-first-issue). When it hands the change back, it gives you a link: review the change
+choose one. When it hands the change back, it gives you a link: review the change
 there and approve the pull request. Nothing reaches GitHub before you approve it; the first time, gitranks.com asks
 for GitHub access to fork the repository and open the pull request in your name. Setup for every client,
 troubleshooting and help:
@@ -106,7 +107,10 @@ above, or by hand: **Customize → Connectors → Add → Add custom connector**
 `https://mcp.gitranks.com/mcp`. Then **Connect** it and sign in on gitranks.com.
 
 In Claude Desktop and claude.ai you can find, take and track issues. The fix needs Claude Code or another agent that
-can run a shell, signed in to the same account: it picks up the issue you took.
+can run a shell, signed in to the same account: it picks up the issue you took. When Claude can't run a shell, it
+gives you the link to
+[gitranks.com/contribute/continue](https://gitranks.com/contribute/continue?utm_source=github&utm_campaign=plugin-readme),
+which sets up Claude Code or Codex.
 
 ### ChatGPT
 
@@ -114,8 +118,11 @@ Open [GitRanks Contribute in the ChatGPT plugin directory](https://chatgpt.com/p
 ChatGPT asks you to sign in: your browser opens GitRanks, where you allow it. Then start a new chat and pick it with
 **@**.
 
-In ChatGPT, on the web, desktop or your phone, you can find, take and track issues. The fix needs Codex or another
-agent that can run a shell, signed in to the same account: it picks up the issue you took.
+In ChatGPT, on the web, desktop or your phone, you can find issues, choose one and track your work. ChatGPT can't run
+a shell, so it takes no issue: for the one you choose it gives you a link to
+[gitranks.com/contribute/continue](https://gitranks.com/contribute/continue?utm_source=github&utm_campaign=plugin-readme),
+which sets up Codex or Claude Code, signed in to the same account, and gives you a prompt to go on with (it names the
+issue when ChatGPT showed it in full; for a hidden one, your agent finds it again with you).
 
 ### Gemini CLI
 
