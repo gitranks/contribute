@@ -23,7 +23,7 @@ call answers that sign-in is required, ask the user to start their client's sign
 - ChatGPT or another app: connect GitRanks Contribute again from the app's settings.
 
 Never ask them to paste anything from that page. A personal token is only for clients that can't sign in: see
-https://github.com/gitranks/contribute#use-a-token-instead.
+https://github.com/gitranks/contribute/blob/main/docs/install.md#use-a-token-instead.
 
 Pressing Allow finishes the Contribute setup for most users. A user who connected with a personal token or already
 uses GitRanks Learn, and Learn mode (`mode: "learn"`), need a 2-minute setup on gitranks.com once: if an answer says
