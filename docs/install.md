@@ -24,7 +24,7 @@ One click, then confirm in your client and sign in on gitranks.com when it asks:
 - **Kiro:** [![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=gitranks&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.gitranks.com%2Fmcp%22%7D)
 - **ChatGPT:** [GitRanks Contribute in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6afdb40f4a68819197f8b138e9a15210): press **Install plugin**.
 
-The Claude, Cursor, VS Code and Kiro links open the client's own add-server dialog with the URL filled in; nothing is added until you confirm it there. The ChatGPT link opens the plugin's page in the directory. The setup line for every other client is below. Whichever client you use, the same limits keep it [fair to maintainers](#fair-to-maintainers).
+The Claude, Cursor, VS Code and Kiro links open the client's own add-server dialog with the URL filled in; nothing is added until you confirm it there. The ChatGPT link opens the plugin's page in the directory. The setup line for every other client is below. Whichever client you use, the same limits keep it [fair to maintainers](../README.md#fair-to-maintainers).
 
 ### Claude Code
 
