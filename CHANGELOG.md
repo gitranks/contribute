@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- README: what it is, the install buttons on one line and how it works come first, then the film; every paragraph is one
+  line, so pages that keep line breaks (the GitHub MCP Registry) show whole sentences. The setup section is gone: signing
+  in sets you up, and a token user gets the setup link under "How you connect".
+- The Devin manifest names the server by its URL alone, which the Claude plugin directory's policy accepts.
+
 ## 0.8.1 (2026-12-17)
 
 - The ChatGPT directory listing names Codex alone as the agent to fix an issue in, as the directory asks of a
