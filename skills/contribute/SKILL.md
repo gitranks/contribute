@@ -25,9 +25,9 @@ call answers that sign-in is required, ask the user to start their client's sign
 Never ask them to paste anything from that page. A personal token is only for clients that can't sign in: see
 https://github.com/gitranks/contribute#use-a-token-instead.
 
-Pressing Allow finishes the user's setup. A user who connected with a personal token finishes a 2-minute setup on
-gitranks.com once: if an answer says setup is not finished, give the user the link it names and take no issue until
-they are done.
+Pressing Allow finishes the Contribute setup for most users. A user who connected with a personal token or already
+uses GitRanks Learn, and Learn mode (`mode: "learn"`), need a 2-minute setup on gitranks.com once: if an answer says
+setup is not finished, give the user the link it names and take no issue until they are done.
 
 When a call is refused, its answer says why and names the next step: tell the user in plain words and follow it.
 
@@ -88,8 +88,9 @@ takes nothing. Where a claim went through, the other agent picks up the issue; o
 
 Other tools:
 - `my_contributions` lists the user's work in groups: `working` (claims), `review` (fixes waiting on the user's
-  review, with `reviewUrl` and `reviewEndsAt`), `pr` (pull requests) and, when it lists all of them (the default), `ended` (attempts that
-  ended in the last 14 days, each with `endReason` and a note saying why). Its answer says what each needs next.
+  review, with `reviewUrl` and `reviewEndsAt`), `pr` (pull requests) and, when it lists all of them (the default),
+  `ended` (attempts that ended in the last 14 days, each with `endReason` and a note saying why). Its answer says what
+  each needs next.
 - `start_follow_up` works on a reviewer's feedback on an open pull request.
   On a follow-up, fix only the failing checks this pull request's change causes; leave the others alone and say in
   `brief` which and why. Then pass `checks` to `submit_patch` or `release_issue`: one entry per failing check the
@@ -150,8 +151,8 @@ below.
 - Never post anything on GitHub yourself: GitRanks posts what the user approves.
 - A claim lasts 24 hours from your last call naming it, 7 days at most. A patch that passes the checks must come
   within 48 hours of the claim (or the follow-up's start), of a send-back or of your last passing submission, or the
-  claim lapses; GitRanks emails the user before a claim with no fix yet runs out. Release an issue you stop working
-  on.
+  claim lapses. GitRanks may email the user before a claim with no fix yet runs out; don't count on it. Release an
+  issue you stop working on.
 
 ## Proof
 

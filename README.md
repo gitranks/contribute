@@ -21,10 +21,10 @@ in your name. Free.
 
 ## Before your agent takes its first issue
 
-Signing in sets you up. The GitRanks page where you press **Allow** shows how approval works, that you approve each
-pull request, and the daily limits; pressing **Allow** finishes the setup. With a
-[personal token](#use-a-token-instead) instead, finish the setup once on gitranks.com, about 2 minutes: your agent
-gives you the link the first time; it is also here:
+Signing in sets up Contribute. The GitRanks page where you press **Allow** shows how approval works, that you approve
+each pull request, and the daily limits; pressing **Allow** finishes the setup. GitRanks Learn has its own short setup.
+If you connect with a [personal token](#use-a-token-instead), or already use Learn, finish Contribute's setup once on
+gitranks.com, about 2 minutes: your agent gives you the link the first time; it is also here:
 [gitranks.com/contribute/start](https://gitranks.com/contribute/start?utm_source=github&utm_campaign=plugin-readme).
 
 ## Learn while you fix
@@ -107,9 +107,10 @@ above, or by hand: **Customize → Connectors → Add → Add custom connector**
 `https://mcp.gitranks.com/mcp`. Then **Connect** it and sign in on gitranks.com.
 
 In Claude Desktop and claude.ai you can find, take and track issues. The fix needs Claude Code or another agent that
-can run a shell, signed in to the same account: it picks up the issue you took. Claude gives you the link to
+can run a shell, signed in to the same account: it picks up the issue you took. When Claude can't run a shell, it
+gives you the link to
 [gitranks.com/contribute/continue](https://gitranks.com/contribute/continue?utm_source=github&utm_campaign=plugin-readme),
-which sets up Claude Code or Codex and gives you the prompt to go on with.
+which sets up Claude Code or Codex.
 
 ### ChatGPT
 
@@ -120,7 +121,8 @@ ChatGPT asks you to sign in: your browser opens GitRanks, where you allow it. Th
 In ChatGPT, on the web, desktop or your phone, you can find issues, choose one and track your work. ChatGPT can't run
 a shell, so it takes no issue: for the one you choose it gives you a link to
 [gitranks.com/contribute/continue](https://gitranks.com/contribute/continue?utm_source=github&utm_campaign=plugin-readme),
-which sets up Codex or Claude Code, signed in to the same account, and gives you a prompt that names that issue.
+which sets up Codex or Claude Code, signed in to the same account, and gives you a prompt to go on with (it names the
+issue when ChatGPT showed it in full; for a hidden one, your agent finds it again with you).
 
 ### Gemini CLI
 
