@@ -25,8 +25,11 @@ call answers that sign-in is required, ask the user to start their client's sign
 Never ask them to paste anything from that page. A personal token is only for clients that can't sign in: see
 https://github.com/gitranks/contribute#use-a-token-instead.
 
-Before the first issue, the user finishes a 2-minute setup on gitranks.com once. If an answer says setup is not
-finished, give the user the link it names and take no issue until they are done.
+Pressing Allow finishes the user's setup. A user who connected with a personal token finishes a 2-minute setup on
+gitranks.com once: if an answer says setup is not finished, give the user the link it names and take no issue until
+they are done.
+
+When a call is refused, its answer says why and names the next step: tell the user in plain words and follow it.
 
 ## The loop
 
@@ -37,7 +40,9 @@ finished, give the user the link it names and take no issue until they are done.
    has `masked` null. Show the user a few candidates and let them pick, unless they already named one. If nothing
    matches your filters, offer fewer. With none and nothing back, say a new account's first picks take a minute or
    two and new ones come every day; if the user picked languages or kinds, they can widen them at
-   https://gitranks.com/my/settings/work. For more, ask for the next page with `after`.
+   https://gitranks.com/my/settings/work. For more, ask for the next page with `after`. When the answer says first
+   that fixing needs a shell and you can't run one, follow it: let the user choose and give them the link it names
+   (see "Without a shell" below).
 2. **Claim.** Call `claim_issue` with the item's `masked.id` as `maskId`, or with the `issueId` or GitHub URL of an
    issue shown in full or named by the user. The answer is the brief: the full issue, the clone URL, the base branch,
    how the repository builds and tests, and its contribution rules. Claim only the issue the user picked: each claim
@@ -68,15 +73,23 @@ finished, give the user the link it names and take no issue until they are done.
    issue back with `release_issue`.
 6. **Tell the user** to review and approve the pull request within 48 hours: give them the link from the answer to
    `submit_patch`. Nothing reaches GitHub until they approve it there; the first time, gitranks.com asks for GitHub
-   access to fork the repository and open the pull request in their name. If they send it back with a note,
-   `my_contributions` shows it (`changesRequested`): fix it and call `submit_patch` again.
+   access to fork the repository and open the pull request in their name. The review ends unapproved at
+   `reviewEndsAt` (in `my_contributions`), and the fix is then discarded. If they send it back with a note,
+   `my_contributions` shows it (`changesRequested`): fix it and call `submit_patch` again. If an approved fix could not
+   open its pull request and came back to review, its row has `submitNote`: tell the user what it says to do.
 
-If you can't run a shell here (for example a chat app on the web or on a phone), you can still find, take and track
-issues. Say that the fix needs an agent with a shell, such as Codex or Claude Code, signed in to the same GitRanks
-account, which can pick up the issue; or offer to give it back with `release_issue`.
+**Without a shell** (for example a chat app on the web or on a phone), you can still find issues and track the user's
+work, but the fix needs an agent that can run a shell, such as Claude Code or Codex, signed in to the same GitRanks
+account. Let the user choose an issue, then give them the link the answer names
+(https://gitranks.com/contribute/continue, with the chosen issue when the answer gives it): it sets up such an agent
+and gives the prompt to go on with. Some apps can't take an issue at all: `claim_issue` answers `needs_shell` and
+takes nothing. Where a claim went through, the other agent picks up the issue; or offer to give it back with
+`release_issue`.
 
 Other tools:
-- `my_contributions` lists the user's claims and pull requests.
+- `my_contributions` lists the user's work in groups: `working` (claims), `review` (fixes waiting on the user's
+  review, with `reviewUrl` and `reviewEndsAt`), `pr` (pull requests) and, when it lists all of them (the default), `ended` (attempts that
+  ended in the last 14 days, each with `endReason` and a note saying why). Its answer says what each needs next.
 - `start_follow_up` works on a reviewer's feedback on an open pull request.
   On a follow-up, fix only the failing checks this pull request's change causes; leave the others alone and say in
   `brief` which and why. Then pass `checks` to `submit_patch` or `release_issue`: one entry per failing check the
@@ -137,7 +150,8 @@ below.
 - Never post anything on GitHub yourself: GitRanks posts what the user approves.
 - A claim lasts 24 hours from your last call naming it, 7 days at most. A patch that passes the checks must come
   within 48 hours of the claim (or the follow-up's start), of a send-back or of your last passing submission, or the
-  claim lapses. Release an issue you stop working on.
+  claim lapses; GitRanks emails the user before a claim with no fix yet runs out. Release an issue you stop working
+  on.
 
 ## Proof
 
