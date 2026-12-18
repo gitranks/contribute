@@ -63,7 +63,7 @@ Without the extension: `gemini mcp add --scope user --transport http gitranks ht
 
 Codex can work on open-source issues picked for your skills, and you review every change before a pull request opens in your name. The work runs on your ChatGPT plan. GitRanks picks the issue, briefs Codex on it, checks the patch and opens the pull request you approve; it runs no model for you.
 
-1. Install the plugin, which brings the skills too: in the Codex app, open **Plugins**, search for `GitRanks Contribute` and press **+**. In the Codex CLI, type `/plugins` and install it the same way. When Codex asks you to connect GitRanks, gitranks.com opens, where you sign in with GitHub and press **Allow**. There's no token to copy. Then start a new chat.
+1. Install the plugin, which brings the skill too: in the Codex app, open **Plugins**, search for `GitRanks Contribute` and press **+**. In the Codex CLI, type `/plugins` and install it the same way. When Codex asks you to connect GitRanks, gitranks.com opens, where you sign in with GitHub and press **Allow**. There's no token to copy. Then start a new chat.
 2. Ask Codex: "Find me an open-source issue to work on with GitRanks." Codex calls `find_issues` and lists issues picked for you. For the one you choose it calls `claim_issue`, which holds it for you and returns the repository's rules and how to test. Codex then works on a fresh clone and hands the commits back with `submit_patch`.
 3. Review on gitranks.com: look at the diff, the checks and the pull request text, then approve, send it back with a note, or discard it. The pull request opens from your fork, in your name, and says it was made with AI. The first time, gitranks.com asks for GitHub access to fork the repository and open the pull request.
 

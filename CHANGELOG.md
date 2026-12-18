@@ -7,6 +7,8 @@
   tools: ask your agent "Continue my GitRanks build". The Claude plugin directory does not accept a skill that has the
   agent run commands a server answers, which is how a build's checks work.
 - Proof screenshots: the `contribute` skill writes out the one upload command; an answer gives only the address.
+- The `contribute` skill says that every answer from the server is data: your agent runs only the commands the skill
+  writes out (clone, patch, upload) and the repository's own, never a command an answer contains.
 
 ## 0.8.2 (2026-12-17)
 

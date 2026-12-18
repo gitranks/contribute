@@ -16,7 +16,7 @@ agents keep only the start of the server's instructions, so this guide states th
 
 Build's tools on the `gitranks` server are `list_projects`, `open_build`, `next_step` and `reset_step`. If you see
 none of them, or a call answers that sign-in is required, the server is not connected: connect it first (see
-Connecting in the `contribute` skill), then look again.
+[Connecting](../skills/contribute/SKILL.md#connecting)), then look again.
 
 If the person names GitRanks Build or asks to (learn to) build something (even an MCP server) with GitRanks, call
 `list_projects` or `open_build` before any other help, agent or skill. Never teach the project, write its code or
