@@ -2,7 +2,7 @@
 
 ## How you connect
 
-This repository connects your own agent (Claude Code, Codex, Cursor, Gemini CLI and others) to the GitRanks Contribute MCP server at `https://mcp.gitranks.com/mcp`, and adds a `contribute` skill that walks it through one issue (and a `build` skill for GitRanks Build). It holds only configuration and instructions: the server runs on GitRanks.
+This repository connects your own agent (Claude Code, Codex, Cursor, Gemini CLI and others) to the GitRanks Contribute MCP server at `https://mcp.gitranks.com/mcp`, and adds a `contribute` skill that walks it through one issue. It holds only configuration and instructions: the server runs on GitRanks.
 
 Add the server's URL to your agent, or install the plugin, then sign in from it. Your agent opens gitranks.com in your browser: sign in with GitHub, check what the agent will be able to do, and press **Allow**. Your agent keeps the access it gets and renews it by itself while you use it. Nobody copies a token.
 
@@ -63,7 +63,7 @@ Without the extension: `gemini mcp add --scope user --transport http gitranks ht
 
 Codex can work on open-source issues picked for your skills, and you review every change before a pull request opens in your name. The work runs on your ChatGPT plan. GitRanks picks the issue, briefs Codex on it, checks the patch and opens the pull request you approve; it runs no model for you.
 
-1. Install the plugin, which brings the skills too: in the Codex app, open **Plugins**, search for `GitRanks Contribute` and press **+**. In the Codex CLI, type `/plugins` and install it the same way. When Codex asks you to connect GitRanks, gitranks.com opens, where you sign in with GitHub and press **Allow**. There's no token to copy. Then start a new chat.
+1. Install the plugin, which brings the skill too: in the Codex app, open **Plugins**, search for `GitRanks Contribute` and press **+**. In the Codex CLI, type `/plugins` and install it the same way. When Codex asks you to connect GitRanks, gitranks.com opens, where you sign in with GitHub and press **Allow**. There's no token to copy. Then start a new chat.
 2. Ask Codex: "Find me an open-source issue to work on with GitRanks." Codex calls `find_issues` and lists issues picked for you. For the one you choose it calls `claim_issue`, which holds it for you and returns the repository's rules and how to test. Codex then works on a fresh clone and hands the commits back with `submit_patch`.
 3. Review on gitranks.com: look at the diff, the checks and the pull request text, then approve, send it back with a note, or discard it. The pull request opens from your fork, in your name, and says it was made with AI. The first time, gitranks.com asks for GitHub access to fork the repository and open the pull request.
 
@@ -140,7 +140,7 @@ A token works too: see [Use a token instead](#use-a-token-instead).
 
 ## Plugin formats in this repository
 
-The skills in `skills/contribute/SKILL.md` and `skills/build/SKILL.md` work in any agent that reads Agent Skills. The repository packages them with the server for each plugin format below. Each connects by signing in.
+The skill in `skills/contribute/SKILL.md` works in any agent that reads Agent Skills. The repository packages it with the server for each plugin format below. GitRanks Build needs no skill: the server's tools lead the agent, and [build.md](build.md) is the guide it can read. Each connects by signing in.
 
 - `.claude-plugin/` and `.mcp.json`: the Claude Code plugin and its marketplace (`gitranks`);
 - `gemini-extension.json`: the Gemini CLI extension;

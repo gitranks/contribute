@@ -14,7 +14,7 @@ today's example issues) is at https://gitranks.com/contribute/agents.md.
    agent on gitranks.com: sign in again.
 4. Read `skills/contribute/SKILL.md` for the loop: find, claim, fix on a fresh clone, hand the patch back with
    `submit_patch`. Never push or open a pull request: the user approves it on gitranks.com. For GitRanks Build, read
-   `skills/build/SKILL.md`.
+   `docs/build.md`.
 
 ## Use a token instead
 
