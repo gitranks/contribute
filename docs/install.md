@@ -2,7 +2,7 @@
 
 ## How you connect
 
-This repository connects your own agent (Claude Code, Codex, Cursor, Gemini CLI and others) to the GitRanks Contribute MCP server at `https://mcp.gitranks.com/mcp`, and adds a `contribute` skill that walks it through one issue (and a `build` skill for GitRanks Build). It holds only configuration and instructions: the server runs on GitRanks.
+This repository connects your own agent (Claude Code, Codex, Cursor, Gemini CLI and others) to the GitRanks Contribute MCP server at `https://mcp.gitranks.com/mcp`, and adds a `contribute` skill that walks it through one issue. It holds only configuration and instructions: the server runs on GitRanks.
 
 Add the server's URL to your agent, or install the plugin, then sign in from it. Your agent opens gitranks.com in your browser: sign in with GitHub, check what the agent will be able to do, and press **Allow**. Your agent keeps the access it gets and renews it by itself while you use it. Nobody copies a token.
 
@@ -140,7 +140,7 @@ A token works too: see [Use a token instead](#use-a-token-instead).
 
 ## Plugin formats in this repository
 
-The skills in `skills/contribute/SKILL.md` and `skills/build/SKILL.md` work in any agent that reads Agent Skills. The repository packages them with the server for each plugin format below. Each connects by signing in.
+The skill in `skills/contribute/SKILL.md` works in any agent that reads Agent Skills. The repository packages it with the server for each plugin format below. GitRanks Build needs no skill: the server's tools lead the agent, and [build.md](build.md) is the guide it can read. Each connects by signing in.
 
 - `.claude-plugin/` and `.mcp.json`: the Claude Code plugin and its marketplace (`gitranks`);
 - `gemini-extension.json`: the Gemini CLI extension;

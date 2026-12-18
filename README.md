@@ -32,7 +32,7 @@ With GitRanks Learn, your agent writes a short lesson on each fix, and you answe
 
 ## Install
 
-This repository connects your own agent (Claude Code, Codex, Cursor, Gemini CLI and others) to the GitRanks Contribute MCP server at `https://mcp.gitranks.com/mcp`, and adds a `contribute` skill that walks it through one issue (and a `build` skill for GitRanks Build). It holds only configuration and instructions: the server runs on GitRanks.
+This repository connects your own agent (Claude Code, Codex, Cursor, Gemini CLI and others) to the GitRanks Contribute MCP server at `https://mcp.gitranks.com/mcp`, and adds a `contribute` skill that walks it through one issue. It holds only configuration and instructions: the server runs on GitRanks.
 
 Add the server's URL to your agent, or install the plugin, then sign in from it. Your agent opens gitranks.com in your browser: sign in with GitHub, check what the agent will be able to do, and press **Allow**. Your agent keeps the access it gets and renews it by itself while you use it. Nobody copies a token.
 
@@ -75,10 +75,11 @@ Gemini CLI, Antigravity, GitHub Copilot CLI, Devin, Amp, opencode, Zed, Cline, F
 
 Ask your agent: "Find me an open-source issue to work on with GitRanks." It lists issues picked for you, takes the one you choose, fixes it on your machine and hands the change back. Then review it and approve the pull request on gitranks.com. Merged pull requests stay on your GitHub profile.
 
-In Claude Code the plugin adds three commands:
+In Claude Code the plugin adds two commands:
 - `/gitranks-contribute:find [language, kind or owner/repo]`: issues picked for you, then work on the one you choose;
-- `/gitranks-contribute:status`: the issues you took and your pull requests, and what each one needs from you;
-- `/gitranks-contribute:build [project]`: start or continue a project on GitRanks Build.
+- `/gitranks-contribute:status`: the issues you took and your pull requests, and what each one needs from you.
+
+For GitRanks Build, ask your agent: "Continue my GitRanks build" or "Teach me how to build an MCP server with GitRanks." The server's tools lead it step by step; [docs/build.md](docs/build.md) is the guide an agent can read.
 
 The server also offers one prompt, **Find an open-source issue for me**, with an optional one-word wish such as `typescript`, `docs` or `owner/repo`. Clients that list server prompts show it as a command or menu item; in Claude Code it is an `/mcp__…find_issue` command.
 

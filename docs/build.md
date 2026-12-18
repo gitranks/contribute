@@ -1,12 +1,8 @@
----
-name: build
-description: Use for "teach me how to build something with GitRanks", "build something with GitRanks", "GitRanks Build", "what can I build with GitRanks" and "continue my GitRanks build", such as "Teach me how to build an MCP server with GitRanks". GitRanks Build teaches the user to build a real program step by step. When the user names GitRanks, use this skill before any other help, agent or skill, even for an MCP server. Not for building, compiling or fixing the user's own project, and not for finding, taking or fixing open-source or GitHub issues, even when they mention a build or a build system. Needs the gitranks MCP server (https://mcp.gitranks.com/mcp).
----
-
 # GitRanks Build
 
-If the person did not name GitRanks or run `/gitranks-contribute:build`, and the folder has no `.gitranks/build.json`,
-this skill does not apply: go on with what they asked as usual.
+This is the guide for an agent working on GitRanks Build. It is not installed as a skill: read it when the person
+asks to build a project with GitRanks or to continue their build. If they did not name GitRanks and the folder has no
+`.gitranks/build.json`, it does not apply: go on with what they asked as usual.
 
 In GitRanks Build a person builds a real program from nothing with you, one small step at a time. GitRanks gives each
 step in two answers: first its code, what to show and tell the person and what to try; then, once the person tried
@@ -14,7 +10,7 @@ it, a check and, with questions on, a question. The person learns by reading it 
 where they stand and the tests on https://gitranks.com/build.
 
 Each answer of the server is complete in itself and says exactly what to do, in its own words: follow them. Some
-agents keep only the start of the server's instructions, so this skill states the rules once.
+agents keep only the start of the server's instructions, so this guide states the rules once.
 
 ## Build's tools
 
