@@ -5,6 +5,7 @@
 - The film in the README is loaded by its address instead of being a file of the plugin, and the Claude listing's icon
   sits at `.claude-plugin/icon.png`, where the Claude plugin directory looks for it.
 - Proof screenshots: the upload command spells out that the address is an `https://` one.
+- The `contribute` skill's fix step is worded as before 0.8.3: work on a fresh clone and run the tests.
 
 ## 0.8.3 (2026-12-18)
 
