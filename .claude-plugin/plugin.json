@@ -1,14 +1,14 @@
 {
   "name": "gitranks-contribute",
   "displayName": "GitRanks Contribute",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "description": "Your agent fixes open-source issues picked for you. You approve every pull request on gitranks.com.",
   "author": { "name": "GitRanks", "url": "https://gitranks.com" },
   "homepage": "https://gitranks.com/contribute",
   "repository": "https://github.com/gitranks/contribute",
   "license": "MIT",
   "keywords": ["open-source", "contribute", "github-issues", "pull-request", "help-wanted", "first-contribution"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/gitranks/contribute#readme",
   "privacyPolicyUrl": "https://gitranks.com/privacy",
   "termsOfServiceUrl": "https://gitranks.com/terms"

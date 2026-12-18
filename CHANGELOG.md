@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.4 (unreleased)
+
+- The film in the README is loaded by its address instead of being a file of the plugin, and the Claude listing's icon
+  sits at `.claude-plugin/icon.png`, where the Claude plugin directory looks for it.
+- Proof screenshots: the upload command spells out that the address is an `https://` one.
+
 ## 0.8.3 (2026-12-18)
 
 - GitRanks Build is no longer a skill or a command of the plugin: the `build` skill is now the guide

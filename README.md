@@ -12,7 +12,7 @@ Your agent fixes open-source issues picked for you. You read every change and ap
 
 [Install it](#install) for your agent, sign in once on gitranks.com from your agent (pressing **Allow** there also sets you up), then ask: "Find me an open-source issue to work on with GitRanks."
 
-[![In Claude Code: install the plugin with one command, sign in once on gitranks.com, then ask for an open-source issue and get your picks](assets/one-command.gif)](#claude-code)
+[![In Claude Code: install the plugin with one command, sign in once on gitranks.com, then ask for an open-source issue and get your picks](https://raw.githubusercontent.com/gitranks/contribute/v0.8.3/assets/one-command.gif)](#claude-code)
 
 ## Learn while you fix
 
