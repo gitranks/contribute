@@ -1,9 +1,16 @@
 # Changelog
 
+## 0.9.0 (unreleased)
+
+- The plugin is about open-source issues alone. GitRanks Build is no longer part of it: its guide `docs/build.md` is
+  gone, and the README, `docs/install.md` and `llms-install.md` no longer mention it. Build stays on
+  [gitranks.com/build](https://gitranks.com/build), where your builds and what you built are.
+- The `contribute` skill and the commands `/gitranks-contribute:find` and `/gitranks-contribute:status` are unchanged.
+
 ## 0.8.3 (2026-12-18)
 
 - GitRanks Build is no longer a skill or a command of the plugin: the `build` skill is now the guide
-  [docs/build.md](docs/build.md), and `/gitranks-contribute:build` is gone. Build works as before through the server's
+  `docs/build.md`, and `/gitranks-contribute:build` is gone. Build works as before through the server's
   tools: ask your agent "Continue my GitRanks build". The Claude plugin directory does not accept a skill that has the
   agent run commands a server answers, which is how a build's checks work.
 - Proof screenshots: the `contribute` skill writes out the one upload command; an answer gives only the address.

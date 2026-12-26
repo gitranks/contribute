@@ -140,7 +140,7 @@ A token works too: see [Use a token instead](#use-a-token-instead).
 
 ## Plugin formats in this repository
 
-The skill in `skills/contribute/SKILL.md` works in any agent that reads Agent Skills. The repository packages it with the server for each plugin format below. GitRanks Build needs no skill: the server's tools lead the agent, and [build.md](build.md) is the guide it can read. Each connects by signing in.
+The skill in `skills/contribute/SKILL.md` works in any agent that reads Agent Skills. The repository packages it with the server for each plugin format below. Each connects by signing in.
 
 - `.claude-plugin/` and `.mcp.json`: the Claude Code plugin and its marketplace (`gitranks`);
 - `gemini-extension.json`: the Gemini CLI extension;

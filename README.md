@@ -79,8 +79,6 @@ In Claude Code the plugin adds two commands:
 - `/gitranks-contribute:find [language, kind or owner/repo]`: issues picked for you, then work on the one you choose;
 - `/gitranks-contribute:status`: the issues you took and your pull requests, and what each one needs from you.
 
-For GitRanks Build, ask your agent: "Continue my GitRanks build" or "Teach me how to build an MCP server with GitRanks." The server's tools lead it step by step; [docs/build.md](docs/build.md) is the guide an agent can read.
-
 The server also offers one prompt, **Find an open-source issue for me**, with an optional one-word wish such as `typescript`, `docs` or `owner/repo`. Clients that list server prompts show it as a command or menu item; in Claude Code it is an `/mcp__…find_issue` command.
 
 ## Fair to maintainers
@@ -105,7 +103,6 @@ With every tool call, the access token (or your personal token, when you use one
 - for a follow-up, what you asked for in your own words, your agent's reply drafts to the review, its verdict on each failing check (whose it is and why), and what it says only you can do next;
 - what your agent learned about how a repository builds and tests;
 - in GitRanks Learn, the lesson your agent writes on its fix: its steps (text, diagrams, the diff's lines, code excerpts from the repository), its questions with their answers, and which course lesson the fix used; it becomes public, linked from the pull request, when GitRanks opens it;
-- in GitRanks Build, when you start a build: the project, the language, the command that runs it on your machine and the version it printed, the git version and the email `git config user.email` printed, your operating system and whether you want a question on every step; then for each step, that you tried it (or asked to go on), everything its check printed and the letter you picked (or "I don't know");
 - for a proof: its outcome, summary, the section or reply it drafts for the pull request, its notes, a list of what it removed (for example "2 IP addresses"), and its screenshots, which go to upload links the server gives.
 
 Your agent runs on your machine with your own model. GitRanks never sees your other files or your model's API key, and your agent never gets your GitHub access. See the [privacy policy](https://gitranks.com/privacy?utm_source=github&utm_campaign=plugin-readme) and the [maintainers' page](https://gitranks.com/contribute/maintainers?utm_source=github&utm_campaign=plugin-readme) for what GitRanks does with a change and how a repository can opt out.
