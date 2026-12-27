@@ -2,17 +2,17 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "gitranks-contribute",
   "displayName": "GitRanks Contribute",
-  "version": "0.9.0",
-  "description": "Your agent fixes open-source issues picked for you. You approve every pull request on gitranks.com.",
+  "version": "1.0.0",
+  "description": "Contribute to open source on GitHub: find open-source issues worth fixing and open the pull request with your own coding agent.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
-    "Find me an open-source issue to work on with GitRanks",
-    "Find a TypeScript bug I could fix today with GitRanks",
-    "Show the issues I took on GitRanks and my pull requests, and what each one needs from me"
+    "gitranks",
+    "Find me an open-source issue to fix",
+    "What do my pull requests need?"
   ],
   "author": { "name": "GitRanks", "url": "https://gitranks.com" },
   "homepage": "https://gitranks.com/contribute",
   "repository": "https://github.com/gitranks/contribute",
   "license": "MIT",
-  "keywords": ["open-source", "contribute", "github-issues", "pull-request", "help-wanted", "first-contribution"]
+  "keywords": ["github", "open-source", "contribute", "contribution", "issues", "pull-requests", "first-contribution", "oss"]
 }

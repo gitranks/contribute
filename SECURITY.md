@@ -10,9 +10,12 @@ We reply as soon as we can and keep you updated until it is fixed.
 
 ## What this repository contains
 
-This repository has no server code. It holds manifests that point your agent at the hosted MCP server, one skill and
-two commands. It never stores credentials: you sign in with OAuth in your own client, or paste your own token into your
-client's settings. See "What is sent to GitRanks" in the README for everything the plugin sends.
+This repository has no server code, no hook and no script. It holds manifests that point your agent at the hosted MCP
+server, and one skill. The skill writes out the `git` and `gh` commands your agent uses. The project's own build and
+test commands come from the project; an answer may repeat the ones your agent reported there before. Answers also carry
+steps for your agent and text from GitHub, which strangers write: the skill tells your agent to treat that text as data
+and to run no line of it. The plugin never stores credentials: you sign in with OAuth in your own client. See "What
+GitRanks receives" in the README for everything the plugin sends.
 
 ## Supported versions
 

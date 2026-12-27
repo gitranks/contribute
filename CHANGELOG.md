@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.0.0 (unreleased)
+
+- **Say `gitranks`.** One skill, `gitranks`, is the one way in. It shows what needs you and one open-source issue worth
+  fixing, and each answer says what you can say next, in your language. It replaces the `contribute` skill and the
+  commands `/gitranks-contribute:find` and `/gitranks-contribute:status`.
+- **Your agent opens the pull request.** It makes the fix on your computer, shows you what it changed and, after your
+  yes, opens the pull request from your own GitHub account. Nothing waits for an approval on gitranks.com any more.
+- **Your code stays with you.** GitRanks gets the names of the changed files and their line counts, not the change.
+- **Less to sign in for.** The sign-in asks for your GitHub profile and email, and no access to your repositories.
+- **Help with open pull requests.** Say "What do my pull requests need?": your agent works through reviews, failing
+  checks and conflicts, and asks before it sends anything.
+- The README is shorter: installing, how it works, what GitRanks receives, and where to get help.
+- Changes this version does not carry on: lessons and proofs through the plugin. Learn stays on gitranks.com.
+
+**To update** in Claude Code: `claude plugin update gitranks-contribute@gitranks`, then `/reload-plugins`. In any other
+tool, install the plugin again. Then say `gitranks`.
+
 ## 0.9.0 (unreleased)
 
 - The plugin is about open-source issues alone. GitRanks Build is no longer part of it: its guide `docs/build.md` is
