@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Codex: the README and [docs/install.md](docs/install.md) say how to sign in. `codex mcp add` opens the sign-in page
+  by itself; after installing the plugin, run `codex mcp login gitranks` once if Codex doesn't ask. Both say what to do
+  when no browser opens.
+- The other setup sections of the README and docs/install.md name the button to press on gitranks.com, **Allow**.
+
 ## 0.8.3 (2026-12-18)
 
 - GitRanks Build is no longer a skill or a command of the plugin: the `build` skill is now the guide

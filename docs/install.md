@@ -33,7 +33,7 @@ claude plugin install gitranks-contribute@gitranks
 
 On Claude Code 2.1.292 or later, one line does both: `claude plugin install gitranks-contribute --marketplace gitranks/contribute`.
 
-Then run `/mcp`, pick `plugin:gitranks-contribute:gitranks`, choose **Authenticate** and sign in on gitranks.com.
+Then run `/mcp`, pick `plugin:gitranks-contribute:gitranks`, choose **Authenticate**, sign in on gitranks.com and press **Allow**.
 
 Without the plugin: `claude mcp add --scope user --transport http gitranks https://mcp.gitranks.com/mcp`, then `/mcp` → `gitranks` → **Authenticate**.
 
@@ -55,7 +55,7 @@ In ChatGPT, on the web, desktop or your phone, you can find issues, choose one a
 gemini extensions install https://github.com/gitranks/contribute
 ```
 
-Then run `/mcp auth gitranks` and sign in on gitranks.com.
+Then run `/mcp auth gitranks`, sign in on gitranks.com and press **Allow**.
 
 Without the extension: `gemini mcp add --scope user --transport http gitranks https://mcp.gitranks.com/mcp`, then `/mcp auth gitranks`.
 
@@ -63,11 +63,15 @@ Without the extension: `gemini mcp add --scope user --transport http gitranks ht
 
 Codex can work on open-source issues picked for your skills, and you review every change before a pull request opens in your name. The work runs on your ChatGPT plan. GitRanks picks the issue, briefs Codex on it, checks the patch and opens the pull request you approve; it runs no model for you.
 
-1. Install the plugin, which brings the skill too: in the Codex app, open **Plugins**, search for `GitRanks Contribute` and press **+**. In the Codex CLI, type `/plugins` and install it the same way. When Codex asks you to connect GitRanks, gitranks.com opens, where you sign in with GitHub and press **Allow**. There's no token to copy. Then start a new chat.
+1. In a terminal, run `codex mcp add gitranks --url https://mcp.gitranks.com/mcp`. Your browser opens gitranks.com, where you sign in with GitHub and press **Allow**. There's no token to copy. Then start Codex.
+
+   Or install the plugin, which brings the skill too: in the Codex app, open **Plugins**, search for `GitRanks Contribute` and press **+**. In the Codex CLI, type `/plugins` and install it the same way. Then start a new chat. If Codex doesn't ask you to sign in, run `codex mcp login gitranks` once in a terminal and press **Allow**. You can do that while Codex is open and go on in the same chat.
 2. Ask Codex: "Find me an open-source issue to work on with GitRanks." Codex calls `find_issues` and lists issues picked for you. For the one you choose it calls `claim_issue`, which holds it for you and returns the repository's rules and how to test. Codex then works on a fresh clone and hands the commits back with `submit_patch`.
 3. Review on gitranks.com: look at the diff, the checks and the pull request text, then approve, send it back with a note, or discard it. The pull request opens from your fork, in your name, and says it was made with AI. The first time, gitranks.com asks for GitHub access to fork the repository and open the pull request.
 
-Without the plugin, run `codex mcp add gitranks --url https://mcp.gitranks.com/mcp` in a terminal. It signs in right away; if no browser opens, run `codex mcp login gitranks`. The IDE extension has no plugins: in its settings, open **MCP servers → Add server**, name it `gitranks`, choose **Streamable HTTP**, enter `https://mcp.gitranks.com/mcp` and restart the extension. The first time it uses GitRanks, gitranks.com opens, where you press **Allow**.
+If no browser opens, run `codex mcp login gitranks --no-browser`: it prints the address to open and says what to do next. To see whether you are signed in, run `codex mcp list`: `Not logged in` next to `gitranks` means the sign-in is still to do.
+
+The IDE extension has no plugins: in its settings, open **MCP servers → Add server**, name it `gitranks`, choose **Streamable HTTP**, enter `https://mcp.gitranks.com/mcp` and restart the extension. The first time it uses GitRanks, gitranks.com opens, where you press **Allow**.
 
 ## Cursor
 
