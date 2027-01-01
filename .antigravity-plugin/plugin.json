@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "gitranks-contribute",
   "displayName": "GitRanks Contribute",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Contribute to open source on GitHub: find open-source issues worth fixing and open the pull request with your own coding agent.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [

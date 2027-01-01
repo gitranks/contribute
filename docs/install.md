@@ -40,7 +40,7 @@ On a version older than 2.1.292, step 1 is two commands: `claude plugin marketpl
 
 - **Update:** `copilot plugin update gitranks-contribute`, then start a new session.
 - **Another GitHub account:** `/mcp auth gitranks` again. It opens a new sign-in.
-- **Known limits:** Copilot asks before commands and changed files: clone, commit, push, pull request. For some of them it offers to allow the same kind for the rest of the session, for others it asks each time.
+- **Known limits:** Copilot asks before GitRanks' own tools, commands and changed files: clone, commit, push, pull request. For some of them it offers to allow the same kind for the rest of the session, for others it asks each time.
 
 ## VS Code with Copilot
 

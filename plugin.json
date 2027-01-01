@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gitranks-contribute",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Contribute to open source on GitHub: find open-source issues worth fixing and open the pull request with your own coding agent.",
   "author": {
     "name": "GitRanks",
@@ -102,7 +102,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Version 1.0.0. Say \"gitranks\" to start: one issue worth fixing, with its choices. Your agent now makes the fix on your computer and opens the pull request itself, from your GitHub account, after your yes. New: what your open pull requests need, with help for reviews, failing checks and conflicts. Sign-in asks for your profile and email only."
+        "release_notes": "Version 1.0.1. Say \"gitranks\" to start: one issue worth fixing, with its choices. Your agent now makes the fix on your computer and opens the pull request itself, from your GitHub account, after your yes. New: what your open pull requests need, with help for reviews, failing checks and conflicts. Sign-in asks for your profile and email only."
       }
     }
   }
