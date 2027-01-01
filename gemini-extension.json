@@ -1,7 +1,7 @@
 {
   "name": "gitranks-contribute",
-  "version": "0.8.3",
-  "description": "Your agent fixes open-source issues picked for you. You approve every pull request on gitranks.com.",
+  "version": "1.0.0",
+  "description": "Contribute to open source on GitHub: find open-source issues worth fixing and open the pull request with your own coding agent.",
   "mcpServers": {
     "gitranks": {
       "httpUrl": "https://mcp.gitranks.com/mcp"
