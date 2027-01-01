@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 (2027-01-01)
+
+- **The skill approves no tool ahead.** In 1.0.0 it approved GitRanks' own tools, so a client that lets a skill do that ran
+  them without a question. Now your client may ask before it uses them. GitHub Copilot in a terminal now asks.
+- Nothing else in the skill changed. The README still lists all fourteen tools, what each one stores and what each client
+  asks.
+
+**To update** in Claude Code: `claude plugin update gitranks-contribute@gitranks`, then `/reload-plugins`. In any other
+tool, follow the install guide, `docs/install.md`. Then say `gitranks`.
+
 ## 1.0.0 (2027-01-01)
 
 - **Say `gitranks`.** One skill, `gitranks`, is the one way in. It shows what needs you and one open-source issue worth

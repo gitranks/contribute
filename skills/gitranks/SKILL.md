@@ -1,10 +1,6 @@
 ---
 name: gitranks
-description: Find an open-source issue worth fixing with GitRanks Contribute, fix it on this computer, open
-  the pull request from the person's own GitHub account, and follow it. Use when the person says "gitranks",
-  asks for an open-source issue to work on, wants to contribute to open source, or asks about their GitRanks
-  issues or pull requests, in any language. Load it before the first call of a GitRanks tool, it says how to call them.
-allowed-tools: "gitranks(home) gitranks(list_issues) gitranks(get_issue) gitranks(start_issue) gitranks(release_issue) gitranks(skip_issue) gitranks(prepare_pull_request) gitranks(report_pull_request) gitranks(get_pull_request) gitranks(my_pull_requests) gitranks(report_resolution) gitranks(answer_fair_use) gitranks(get_settings) gitranks(update_settings)"
+description: Find an open-source issue worth fixing with GitRanks Contribute, fix it on this computer, open the pull request from the person's own GitHub account, and follow it. Use when the person says "gitranks", asks for an open-source issue to work on, wants to contribute to open source, or asks about their GitRanks issues or pull requests, in any language. Load it before the first call of a GitRanks tool, it says how to call them.
 ---
 
 # GitRanks Contribute

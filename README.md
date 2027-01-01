@@ -25,9 +25,9 @@ The sign-in opens gitranks.com in your browser: sign in with GitHub and press **
 4. It shows you what it changed and what it will post. The skill tells it to wait for your yes, then to open the pull request from your own GitHub account.
 5. GitRanks follows the pull request. Say "What do my pull requests need?" and your agent helps with reviews, failing checks and conflicts.
 
-## What runs with no question
+## What your agent can call, and what your client asks
 
-The plugin lets your agent call these fourteen tools without asking you each time, where your client allows a plugin to do that. None of them writes on GitHub or on your computer.
+GitRanks has these fourteen tools. The plugin approves none of them ahead: your client asks before it uses them as it is set to. None of them writes on GitHub or on your computer.
 
 | Tool | What it does | What GitRanks stores |
 | --- | --- | --- |
@@ -48,17 +48,17 @@ The plugin lets your agent call these fourteen tools without asking you each tim
 
 These limits hold whoever makes the calls: 3 issues held at once, 10 starts a day, 30 issues skipped a day, 10 changes of settings a day and 20 pull requests reported a day.
 
-Shell commands are never approved ahead. Your client asks for each as it is set to. The skill tells your agent to change nothing on GitHub before your yes: no fork, push, pull request, reply or close.
+The plugin approves no shell command ahead either. Your client asks for each as it is set to. The skill tells your agent to change nothing on GitHub before your yes: no fork, push, pull request, reply or close.
 
 What comes next is yours to choose. In Claude Code and Copilot most steps come as a question: pick an answer, or type your own. A list of issues is plain text: type a row's number. In Codex the choices stand in the last line: type one. Nothing goes to GitHub before you pick that step yourself or tell your agent to do it, such as "open the pull request". To pick answers in Codex too, run `codex features enable default_mode_request_user_input`. A step on GitHub is typed there all the same.
 
-What each client asks today. The counts are from single sessions on 30 and 31 December, with earlier wordings of the skill:
+What each client asks today. The counts are from single sessions on 30 and 31 December, with earlier versions of the skill, which approved GitRanks' own tools ahead:
 
 - **Claude Code in a terminal, automatic mode:** In auto mode Claude Code normally does the work without permission questions. GitRanks still waits for your yes before it opens a pull request.
-- **Claude Code in a terminal, ask-every-time mode:** Claude Code asks before it loads the skill, before each GitRanks step, each command and each file change. Expect about 20 questions for a small fix.
-- **GitHub Copilot in a terminal:** GitRanks' own tools run without questions. Copilot still asks before most commands and each file change: about ten questions for a small fix, and one more to send it.
+- **Claude Code in a terminal, ask-every-time mode:** Claude Code asks before each GitRanks step, each command and each file change. We counted about 20 questions for a small fix. It also asked before it loaded the skill, only because that skill approved tools ahead. This one approves none, so we expect that question to go.
+- **GitHub Copilot in a terminal:** it asks before it uses GitRanks' own tools, and before most commands and each file change. We have not counted yet how many questions that makes for a small fix.
 - **Codex, in a terminal and in VS Code, set to ask for approval:** it asks before each command that needs the network: about four questions for a small fix, and one more to send it. Files and commits in the work folder brought no question. It can also ask before an issue is given back or a setting is changed.
-- **GitHub Copilot in VS Code:** GitRanks' own tools ask here too. In one session it was ten questions for a small fix, and two more to send it. File changes brought none.
+- **GitHub Copilot in VS Code:** it asks before it uses GitRanks' own tools here too. In one session it was ten questions for a small fix, and two more to send it. File changes brought none.
 - **Claude Code in VS Code, ask-every-time mode:** it asks about the same things as in a terminal. We counted at least 24 questions in one session that started two issues and fixed one of them. We have not counted its automatic mode there.
 
 Claude Code also asks once per folder whether you trust it. The answer it marks first is "No, exit", so choose yes before you press Enter. Another client may ask that too.
